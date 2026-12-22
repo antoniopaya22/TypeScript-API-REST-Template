@@ -1,5 +1,8 @@
 # TypeScript-API-REST-Template
 
+> [!WARNING]
+> **Proyecto archivado, sin mantenimiento desde 2023.** Sus dependencias tienen vulnerabilidades conocidas: no lo uses en producción. Se conserva como referencia. La plantilla de API que mantengo es [go-rest-template](https://github.com/antoniopaya22/go-rest-template).
+
 [![Build Status](https://travis-ci.com/antonioalfa22/TypeScript-API-REST-Template.svg?branch=master)](https://travis-ci.com/antonioalfa22/TypeScript-API-REST-Template)
 [![Open Source Love](https://badges.frapsoft.com/os/mit/mit.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
 [![NPM version](https://badge.fury.io/js/badge-list.svg)](https://github.com/antonioalfa22/TypeScript-API-REST-Template)
